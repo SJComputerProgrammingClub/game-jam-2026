@@ -10,7 +10,6 @@ Make a small game over Christmas break!
 
 - Starts: Monday, December 7, 2026, at the club meeting
 - Due: Tuesday, January 5, 2027, at 11:59 PM
-- Demos: our first club meeting in January
 
 **How to submit will be posted here soon!**
 
@@ -23,4 +22,4 @@ Make a small game over Christmas break!
 
 ## Resources
 
-Many game engines have very good docs, like [Godot](https://docs.godotengine.org/en/stable/), that are for beginners.
+Many game engines have very good documentations and guides for beginners, like [Godot](https://docs.godotengine.org/en/stable/).
