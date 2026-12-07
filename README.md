@@ -16,7 +16,7 @@ Make a small game over Christmas break!
 ## Rules
 
 - Use any language, engine or tool: Python, Godot, Unity, etc.
-- Work alone or in a team of up to 3.
+- Work alone or in teams.
 - Make a working game, it can be small or large.
 - Keep it school appropriate.
 
