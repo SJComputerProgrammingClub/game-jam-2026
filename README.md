@@ -8,7 +8,7 @@ Make a small game over Christmas break!
 
 ## Dates
 
-- Starts: Monday, December 7, 2026, at the club meeting
+- Starts: Monday, December 7, 2026
 - Due: Tuesday, January 5, 2027, at 11:59 PM
 
 **How to submit will be posted here soon!**
