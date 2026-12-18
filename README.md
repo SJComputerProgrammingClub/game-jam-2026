@@ -11,7 +11,9 @@ Make a small game over Christmas break!
 - Starts: Monday, December 7, 2026
 - Due: Tuesday, January 5, 2027, at 11:59 PM
 
-**How to submit will be posted here soon!**
+## How to submit
+
+Fill out the [submission form](https://docs.google.com/forms/d/e/1FAIpQLSf-TtAYajh_EvKZrg3vydZbCaU2r-BlDbaLPUT-rSKCZdnrMQ/viewform) with a link to your game (Google Drive, GitHub, itch.io, etc.). Make sure anyone with the link can open it. Teams only need to submit once.
 
 ## Rules
 
