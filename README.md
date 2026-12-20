@@ -13,7 +13,7 @@ Make a small game over Christmas break!
 
 ## How to submit
 
-Fill out the [submission form](https://docs.google.com/forms/d/e/1FAIpQLSf-TtAYajh_EvKZrg3vydZbCaU2r-BlDbaLPUT-rSKCZdnrMQ/viewform) with a link to your game (Google Drive, GitHub, itch.io, etc.). Make sure anyone with the link can open it. Teams only need to submit once.
+Fill out the [submission form](https://docs.google.com/forms/d/e/1FAIpQLSf-TtAYajh_EvKZrg3vydZbCaU2r-BlDbaLPUT-rSKCZdnrMQ/viewform) with a link to your game and its source code (Google Drive, GitHub, etc.). Make sure anyone with the link can open it. Teams only need to submit once.
 
 ## Rules
 
@@ -21,6 +21,10 @@ Fill out the [submission form](https://docs.google.com/forms/d/e/1FAIpQLSf-TtAYa
 - Work alone or in teams.
 - Make a working game, it can be small or large.
 - Keep it school appropriate.
+- Make the game yourself. Don't use AI to make a quick game for you.
+- Submit your source code.
+
+The winner will get a prize!
 
 ## Resources
 
